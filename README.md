@@ -1,5 +1,5 @@
 ## I know not who you are nor how i came to find you but may i just say,
-# 😏 _hii_ ✨
+# _hii_ ✨
 
 <!--
 **aphorism888/aphorism888** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
